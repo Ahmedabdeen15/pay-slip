@@ -5,7 +5,15 @@
 *.xlsx
 *.ppt
 *.pptx
-*.txt
 *.csv
 *.json
 *.xml
+*.html
+.venv
+dist
+build
+QUICK_BUILD.md
+BUILD_INSTRUCTIONS.md
+build_exe.bat
+build_exe_simple.py
+
